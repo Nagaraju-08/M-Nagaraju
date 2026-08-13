@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M. Nagaraju | AI & ML Engineer | Full-Stack Developer Portfolio</title>
+  <meta name="description" content="Personal Portfolio of M. Nagaraju - Artificial Intelligence & Machine Learning Student, Full Stack Developer skilled in Python, Django, React.js, and AI-driven solutions." />
+  <meta name="keywords" content="M. Nagaraju, Nagaraju Muchamari, Portfolio, AI, Machine Learning, Python, Django, React.js, Frontend Developer, Hyderabad" />
+  <meta name="author" content="M. Nagaraju" />
+
+  <!-- Open Graph Meta -->
+  <meta property="og:title" content="M. Nagaraju - Portfolio" />
+  <meta property="og:description" content="AI & ML Student & Full-Stack Developer portfolio showcasing innovative projects and technical expertise." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <script type="module" crossorigin src="/assets/index-aLO3cpCn.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Dfl1pkA1.css">
+</head>
+<body class="bg-main text-main selection:bg-cyan-500 selection:text-black">
+  
+  <!-- Interactive Starfield / Particle Background Canvas -->
+  <canvas id="stars-canvas" class="stars-canvas"></canvas>
+
+  <!-- Ambient Glow Elements -->
+  <div class="ambient-glow glow-top-left"></div>
+  <div class="ambient-glow glow-top-right"></div>
+  <div class="ambient-glow glow-mid-left"></div>
+  <div class="ambient-glow glow-bottom-right"></div>
+
+  <!-- Navigation Bar -->
+  <header id="navbar" class="navbar-wrapper">
+    <div class="navbar-container">
+      <!-- Logo -->
+      <a href="#home" class="logo-link">
+        <span class="logo-text">M. NAGARAJU</span>
+        <span class="logo-dot"></span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-desktop">
+        <a href="#home" class="nav-item active">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#education" class="nav-item">Education</a>
+        <a href="#skills" class="nav-item">Skills</a>
+        <a href="#projects" class="nav-item">Projects</a>
+        <a href="#experience" class="nav-item">Experience</a>
+        <a href="#certifications" class="nav-item">Certificates</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <div class="nav-divider"></div>
+        
+        <!-- Let's Talk Button -->
+        <a href="#contact" class="btn-gradient-pill">
+          <i class="fa-regular fa-paper-plane sm-icon"></i>
+          <span class="btn-text">Let's Talk</span>
+        </a>
+
+        <!-- Theme Toggle Switcher -->
+        <button id="theme-toggle" class="btn-icon" aria-label="Toggle dark/light theme" title="Toggle Theme">
+          <i id="theme-icon" class="fa-solid fa-sun text-yellow-400"></i>
+        </button>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button id="menu-toggle" class="btn-icon mobile-only" aria-label="Toggle navigation menu">
+          <i id="menu-icon" class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="mobile-drawer">
+      <nav class="mobile-nav-list">
+        <a href="#home" class="mobile-nav-item active"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#about" class="mobile-nav-item"><i class="fa-solid fa-user"></i> About</a>
+        <a href="#education" class="mobile-nav-item"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+        <a href="#skills" class="mobile-nav-item"><i class="fa-solid fa-code"></i> Skills</a>
+        <a href="#projects" class="mobile-nav-item"><i class="fa-solid fa-laptop-code"></i> Projects</a>
+        <a href="#experience" class="mobile-nav-item"><i class="fa-solid fa-briefcase"></i> Experience</a>
+        <a href="#certifications" class="mobile-nav-item"><i class="fa-solid fa-award"></i> Certificates</a>
+        <a href="#contact" class="mobile-nav-item"><i class="fa-solid fa-envelope"></i> Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Sections -->
+  <main>
+    
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-container">
+        
+        <!-- Left Hero Content -->
+        <div class="hero-content reveal-fade-left">
+          <p class="hero-greeting">HI, I'M <span class="wave-emoji">👋</span></p>
+          <h1 class="hero-title">
+            <span class="gradient-text-hero">M. NAGARAJU</span>
+          </h1>
+
+          <!-- Typewriter Dynamic Role Display -->
+          <h3 class="hero-subtitle">
+            A <span id="typewriter" class="gradient-text-sub"></span><span class="typewriter-cursor">|</span>
+          </h3>
+
+          <p class="hero-bio">
+            Artificial Intelligence & Machine Learning student with hands-on experience in building scalable web architectures, machine learning models, and intelligent automated applications. Passionate about transforming complex engineering challenges into elegant, impactful software.
+          </p>
+
+          <!-- Social Icons & Resume CTA -->
+          <div class="hero-social-wrapper">
+            <a href="https://linkedin.com/in/nagaraju-muchamari" target="_blank" rel="noreferrer" class="social-btn" aria-label="LinkedIn" title="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="social-btn" aria-label="GitHub" title="GitHub Profile">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="mailto:muchamarinagaraju1234@gmail.com" class="social-btn" aria-label="Email" title="Send Email">
+              <i class="fa-regular fa-envelope"></i>
+            </a>
+            <a href="tel:+916301787282" class="social-btn" aria-label="Phone" title="Call Nagaraju">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+
+            <!-- Resume Download Button -->
+            <a href="assets/M_NAGARAJU_Resume.pdf" download="M_NAGARAJU_Resume.pdf" id="resume-btn" class="btn-resume">
+              <span>Resume</span>
+              <i class="fa-solid fa-download"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Hero Floating Avatar -->
+        <div class="hero-visual reveal-fade-right">
+          <!-- Background Glow Halo -->
+          <div class="avatar-glow-halo"></div>
+          
+          <!-- Floating Avatar Card with Animated Gradient Ring -->
+          <div class="avatar-float-box">
+            <div class="avatar-ring">
+              <img src="/assets/profile-CPnWCMHD.png" alt="M. Nagaraju" class="avatar-img" />
+            </div>
+            
+            <!-- Floating Badge: AI & ML -->
+            <div class="floating-badge badge-top-left">
+              <i class="fa-solid fa-brain"></i>
+              <span>AI & ML</span>
+            </div>
+
+            <!-- Floating Badge: Full-Stack -->
+            <div class="floating-badge badge-bottom-right">
+              <i class="fa-solid fa-code"></i>
+              <span>Full-Stack</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About Section">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-badge">GET TO KNOW</p>
+          <h2 class="section-title">
+            <span class="gradient-text-title">ABOUT ME</span>
+          </h2>
+          <div class="gradient-divider"></div>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Left: "By the numbers" Stats Card -->
+          <div class="about-stats-wrapper reveal-fade-left">
+            <div class="stats-gradient-border">
+              <div class="stats-glass-card">
+                <p class="stats-header-tag">BY THE NUMBERS</p>
+                <div class="stats-list">
+                  <div class="stat-item">
+                    <p class="stat-value gradient-text-sub">8.23</p>
+                    <p class="stat-label">B.Tech CGPA</p>
+                  </div>
+                  <div class="stat-item">
+                    <p class="stat-value gradient-text-sub">8+</p>
+                    <p class="stat-label">Technologies</p>
+                  </div>
+                  <div class="stat-item">
+                    <p class="stat-value gradient-text-sub">5+</p>
+                    <p class="stat-label">Projects Built</p>
+                  </div>
+                  <div class="stat-item">
+                    <p class="stat-value gradient-text-sub">100%</p>
+                    <p class="stat-label">SSC Score</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Bio and Pillars -->
+          <div class="about-text-content reveal-fade-right">
+            <h3 class="about-headline">
+              <span class="gradient-text-hero">Building Intelligent, Scalable Software for the Future.</span>
+            </h3>
+
+            <div class="about-paragraphs">
+              <p>
+                I am a dedicated Computer Science & Engineering (Artificial Intelligence and Machine Learning) student at <strong>Sri Indu College of Engineering and Technology</strong>. I specialize in developing modern, full-stack applications with <strong>Python, Django, React.js, JavaScript (ES6), HTML5, and CSS3</strong>.
+              </p>
+              <p>
+                During my <strong>Infosys Springboard Internship</strong>, I engineered frontend modules and interactive assessments for an AI-powered smart speech improvement platform, integrating client-side validation and responsive dashboard interfaces with backend APIs.
+              </p>
+              <p>
+                I am passionate about machine learning, IoT sensor data analytics, clean architecture, and continuous learning. I strive to build real-world software solutions that make a tangible difference.
+              </p>
+            </div>
+
+            <div class="about-divider-line"></div>
+
+            <!-- Highlight Pills -->
+            <div class="about-pills-list">
+              <span class="about-pill">
+                <i class="fa-solid fa-microchip text-accent"></i> Artificial Intelligence
+              </span>
+              <span class="about-pill">
+                <i class="fa-solid fa-network-wired text-accent"></i> Machine Learning
+              </span>
+              <span class="about-pill">
+                <i class="fa-brands fa-python text-accent"></i> Python & Django
+              </span>
+              <span class="about-pill">
+                <i class="fa-brands fa-react text-accent"></i> React & Frontend
+              </span>
+              <span class="about-pill">
+                <i class="fa-solid fa-lightbulb text-accent"></i> Problem Solving
+              </span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-badge">ACADEMIC JOURNEY</p>
+          <h2 class="section-title">
+            <i class="fa-solid fa-graduation-cap header-icon"></i>
+            <span class="gradient-text-title">EDUCATION</span>
+          </h2>
+          <div class="gradient-divider"></div>
+        </div>
+
+        <!-- Vertical Timeline Layout -->
+        <div class="timeline-container">
+          <div class="timeline-line"></div>
+
+          <!-- Education Item 1: B.Tech -->
+          <div class="timeline-item timeline-left reveal-fade-left">
+            <div class="timeline-node">
+              <div class="timeline-node-inner"></div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <h3 class="school-name">Sri Indu College Of Engineering and Technology</h3>
+                <div class="timeline-meta">
+                  <span class="meta-date"><i class="fa-regular fa-calendar"></i> 2023 — 2027</span>
+                  <span class="meta-location"><i class="fa-solid fa-location-dot"></i> Hyderabad, India</span>
+                </div>
+              </div>
+              <p class="degree-title">Bachelor of Technology (B.Tech)</p>
+              <p class="degree-branch">Computer Science and Engineering (Artificial Intelligence and Machine Learning)</p>
+              <div class="score-badge-wrapper">
+                <span class="score-badge">CGPA: 8.23</span>
+              </div>
+              <div class="card-separator"></div>
+              <p class="card-desc">
+                Specializing in AI algorithms, Machine Learning systems, Data Structures, Web Development, and real-world software engineering practices.
+              </p>
+            </div>
+          </div>
+
+          <!-- Education Item 2: Intermediate -->
+          <div class="timeline-item timeline-right reveal-fade-right">
+            <div class="timeline-node">
+              <div class="timeline-node-inner"></div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <h3 class="school-name">Telangana State Model School and Junior College</h3>
+                <div class="timeline-meta">
+                  <span class="meta-date"><i class="fa-regular fa-calendar"></i> 2021 — 2023</span>
+                  <span class="meta-location"><i class="fa-solid fa-location-dot"></i> Maripeda, Telangana</span>
+                </div>
+              </div>
+              <p class="degree-title">Intermediate (Class XII - Senior Secondary)</p>
+              <p class="degree-branch">Mathematics, Physics, Chemistry (MPC)</p>
+              <div class="score-badge-wrapper">
+                <span class="score-badge">Percentage: 96%</span>
+              </div>
+              <div class="card-separator"></div>
+              <p class="card-desc">
+                Developed analytical thinking, mathematical foundation, and structured logical reasoning.
+              </p>
+            </div>
+          </div>
+
+          <!-- Education Item 3: SSC -->
+          <div class="timeline-item timeline-left reveal-fade-left">
+            <div class="timeline-node">
+              <div class="timeline-node-inner"></div>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-header">
+                <h3 class="school-name">Vikas High School</h3>
+                <div class="timeline-meta">
+                  <span class="meta-date"><i class="fa-regular fa-calendar"></i> 2021</span>
+                  <span class="meta-location"><i class="fa-solid fa-location-dot"></i> Thorrur, Telangana</span>
+                </div>
+              </div>
+              <p class="degree-title">Secondary School Certificate (SSC)</p>
+              <p class="degree-branch">General High School Curriculum</p>
+              <div class="score-badge-wrapper">
+                <span class="score-badge">Percentage: 100% (GPA 10.0)</span>
+              </div>
+              <div class="card-separator"></div>
+              <p class="card-desc">
+                Graduated with top academic honors (100%), fostering a passion for science, technology, and mathematics.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. SKILLS & TECH STACK SECTION -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-badge">TECH STACK</p>
+          <h2 class="section-title">
+            <i class="fa-solid fa-code header-icon"></i>
+            <span class="gradient-text-title">SKILLS & EXPERTISE</span>
+          </h2>
+          <div class="gradient-divider"></div>
+        </div>
+
+        <!-- Filter Category Tabs -->
+        <div class="skills-filter-wrapper reveal-fade-up">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="languages">Languages</button>
+          <button class="filter-btn" data-category="frontend">Frontend</button>
+          <button class="filter-btn" data-category="backend">Backend</button>
+          <button class="filter-btn" data-category="ai-ml">AI & ML</button>
+          <button class="filter-btn" data-category="tools">Tools</button>
+        </div>
+
+        <!-- 3D Flip Card Skills Grid -->
+        <div class="skills-grid" id="skills-container">
+
+          <!-- Python -->
+          <div class="skill-card-3d" data-category="languages ai-ml backend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-brands fa-python skill-icon text-[#3776AB]"></i>
+                <span class="skill-mini-badge">Python</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">Python 3</span>
+                <span class="skill-back-sub">Core & OOP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Django -->
+          <div class="skill-card-3d" data-category="backend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <span class="custom-badge-icon text-[#092E20] font-bold">DJ</span>
+                <span class="skill-mini-badge">Django</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">Django</span>
+                <span class="skill-back-sub">Web Framework</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- React.js -->
+          <div class="skill-card-3d" data-category="frontend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-brands fa-react skill-icon text-[#61DAFB]"></i>
+                <span class="skill-mini-badge">React.js</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">React.js</span>
+                <span class="skill-back-sub">UI & Hooks</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- JavaScript (ES6) -->
+          <div class="skill-card-3d" data-category="languages frontend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-brands fa-js skill-icon text-[#F7DF1E]"></i>
+                <span class="skill-mini-badge">JavaScript</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">JavaScript</span>
+                <span class="skill-back-sub">ES6+ & Async</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- HTML5 -->
+          <div class="skill-card-3d" data-category="frontend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-brands fa-html5 skill-icon text-[#E34F26]"></i>
+                <span class="skill-mini-badge">HTML5</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">HTML5</span>
+                <span class="skill-back-sub">Semantic Web</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CSS3 -->
+          <div class="skill-card-3d" data-category="frontend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-brands fa-css3-alt skill-icon text-[#1572B6]"></i>
+                <span class="skill-mini-badge">CSS3</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">CSS3</span>
+                <span class="skill-back-sub">Animations & Grid</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tailwind CSS -->
+          <div class="skill-card-3d" data-category="frontend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-solid fa-wind skill-icon text-[#38BDF8]"></i>
+                <span class="skill-mini-badge">Tailwind</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">Tailwind CSS</span>
+                <span class="skill-back-sub">Modern Styling</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Machine Learning -->
+          <div class="skill-card-3d" data-category="ai-ml">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-solid fa-brain skill-icon text-[#A855F7]"></i>
+                <span class="skill-mini-badge">Machine Learning</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">Machine Learning</span>
+                <span class="skill-back-sub">Scikit-Learn & Models</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Analysis -->
+          <div class="skill-card-3d" data-category="ai-ml">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-solid fa-chart-line skill-icon text-[#00D2EF]"></i>
+                <span class="skill-mini-badge">Data Analysis</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">Data Analytics</span>
+                <span class="skill-back-sub">Pandas & NumPy</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SQL / Database -->
+          <div class="skill-card-3d" data-category="backend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-solid fa-database skill-icon text-[#4D84B0]"></i>
+                <span class="skill-mini-badge">SQL</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">SQL / Relational DB</span>
+                <span class="skill-back-sub">Queries & Schemas</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Git -->
+          <div class="skill-card-3d" data-category="tools">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-brands fa-git-alt skill-icon text-[#F05032]"></i>
+                <span class="skill-mini-badge">Git</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">Git</span>
+                <span class="skill-back-sub">Version Control</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- GitHub -->
+          <div class="skill-card-3d" data-category="tools">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-brands fa-github skill-icon text-[#A855F7]"></i>
+                <span class="skill-mini-badge">GitHub</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">GitHub</span>
+                <span class="skill-back-sub">Collaboration & CI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- REST APIs -->
+          <div class="skill-card-3d" data-category="backend frontend">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-solid fa-arrows-split-up-and-left skill-icon text-[#10B981]"></i>
+                <span class="skill-mini-badge">REST APIs</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">RESTful APIs</span>
+                <span class="skill-back-sub">Integration & Endpoints</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- VS Code -->
+          <div class="skill-card-3d" data-category="tools">
+            <div class="skill-card-inner">
+              <div class="skill-card-front">
+                <i class="fa-solid fa-code-branch skill-icon text-[#007ACC]"></i>
+                <span class="skill-mini-badge">VS Code</span>
+              </div>
+              <div class="skill-card-back">
+                <span class="skill-back-title">VS Code</span>
+                <span class="skill-back-sub">Development Env</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS SECTION -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-badge">MY WORK</p>
+          <h2 class="section-title">
+            <i class="fa-solid fa-laptop-code header-icon"></i>
+            <span class="gradient-text-title">FEATURED PROJECTS</span>
+          </h2>
+          <div class="gradient-divider"></div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+
+          <!-- Project 1: Smart Speech Platform -->
+          <div class="project-card reveal-fade-up">
+            <div class="project-image-box">
+              <img src="/assets/speech-DLQSGq4C.png" alt="Smart Speech Improvement Platform" class="project-img" />
+              <div class="project-image-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Smart Speech Improvement Platform</h3>
+              <p class="project-subtitle">Adaptive Practice & Real-Time Tracking</p>
+              
+              <ul class="project-features">
+                <li><span class="bullet-dot"></span> Developed an AI-driven platform for voice assessment and pronunciation accuracy tracking.</li>
+                <li><span class="bullet-dot"></span> Built interactive, responsive user interfaces using React.js, HTML5, CSS3, and JavaScript.</li>
+                <li><span class="bullet-dot"></span> Implemented adaptive practice modules, audio waveform feedback, and progress metrics.</li>
+              </ul>
+
+              <div class="project-stack">
+                <span class="stack-tag">React.js</span>
+                <span class="stack-tag">JavaScript</span>
+                <span class="stack-tag">Speech AI</span>
+                <span class="stack-tag">HTML5/CSS3</span>
+                <span class="stack-tag">Web Audio</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="btn-project-code">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="btn-project-live">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Smart Irrigation System -->
+          <div class="project-card reveal-fade-up" style="transition-delay: 100ms;">
+            <div class="project-image-box">
+              <img src="/assets/irrigation-80GKrWjN.png" alt="Smart Irrigation System" class="project-img" />
+              <div class="project-image-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Smart Irrigation System</h3>
+              <p class="project-subtitle">AI-Powered IoT Sensor Optimization</p>
+              
+              <ul class="project-features">
+                <li><span class="bullet-dot"></span> Engineered an AI-driven irrigation management system for sustainable water conservation.</li>
+                <li><span class="bullet-dot"></span> Analyzed soil moisture, ambient humidity, and environmental data to automate irrigation decisions.</li>
+                <li><span class="bullet-dot"></span> Built predictive machine learning models in Python for efficient resource allocation.</li>
+              </ul>
+
+              <div class="project-stack">
+                <span class="stack-tag">Python</span>
+                <span class="stack-tag">Machine Learning</span>
+                <span class="stack-tag">IoT Sensors</span>
+                <span class="stack-tag">Scikit-learn</span>
+                <span class="stack-tag">Data Analytics</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="btn-project-code">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="btn-project-live">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Hospital Management System (HMS) -->
+          <div class="project-card reveal-fade-up" style="transition-delay: 200ms;">
+            <div class="project-image-box">
+              <img src="/assets/hms-DrW5u6Bs.png" alt="Hospital Management System" class="project-img" />
+              <div class="project-image-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Hospital Management System (HMS)</h3>
+              <p class="project-subtitle">Full-Stack Healthcare Administration Suite</p>
+              
+              <ul class="project-features">
+                <li><span class="bullet-dot"></span> Designed and developed a full-stack Django web application for automated hospital workflows.</li>
+                <li><span class="bullet-dot"></span> Built role-based portals for doctor appointments, patient medical records, and laboratory tests.</li>
+                <li><span class="bullet-dot"></span> Implemented secure database schemas, session management, and responsive administrative dashboards.</li>
+              </ul>
+
+              <div class="project-stack">
+                <span class="stack-tag">Python</span>
+                <span class="stack-tag">Django</span>
+                <span class="stack-tag">SQLite</span>
+                <span class="stack-tag">JavaScript</span>
+                <span class="stack-tag">Bootstrap/CSS</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="btn-project-code">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="btn-project-live">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4: AI Data Analytics Platform -->
+          <div class="project-card reveal-fade-up" style="transition-delay: 300ms;">
+            <div class="project-image-box">
+              <img src="/assets/analytics-BYsqHtRT.png" alt="AI-Powered Data Analytics Platform" class="project-img" />
+              <div class="project-image-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI Predictive Data Analytics Platform</h3>
+              <p class="project-subtitle">Statistical Modeling & Insights Visualizer</p>
+              
+              <ul class="project-features">
+                <li><span class="bullet-dot"></span> Developed an exploratory data analysis and forecasting dashboard using Python scientific stacks.</li>
+                <li><span class="bullet-dot"></span> Visualized complex trends, distribution anomalies, and correlation matrices for actionable insights.</li>
+                <li><span class="bullet-dot"></span> Integrated automated preprocessing pipelines with machine learning regression benchmarks.</li>
+              </ul>
+
+              <div class="project-stack">
+                <span class="stack-tag">Python</span>
+                <span class="stack-tag">Pandas</span>
+                <span class="stack-tag">NumPy</span>
+                <span class="stack-tag">Matplotlib</span>
+                <span class="stack-tag">Data Science</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="btn-project-code">
+                  <i class="fa-brands fa-github"></i> Code
+                </a>
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="btn-project-live">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. EXPERIENCE / INTERNSHIP SECTION -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-badge">PROFESSIONAL JOURNEY</p>
+          <h2 class="section-title">
+            <i class="fa-solid fa-briefcase header-icon"></i>
+            <span class="gradient-text-title">EXPERIENCE & INTERNSHIP</span>
+          </h2>
+          <div class="gradient-divider"></div>
+        </div>
+
+        <div class="experience-timeline">
+          <div class="exp-timeline-line"></div>
+
+          <!-- Infosys Springboard Internship -->
+          <div class="exp-item reveal-fade-up">
+            <div class="exp-node"></div>
+            <div class="exp-card">
+              <div class="exp-card-header">
+                <div class="exp-role-box">
+                  <div class="exp-icon-box">
+                    <i class="fa-solid fa-code"></i>
+                  </div>
+                  <div>
+                    <h3 class="exp-role">Frontend Developer Intern</h3>
+                    <p class="exp-company">Infosys Springboard (Internship 6.0)</p>
+                  </div>
+                </div>
+
+                <div class="exp-meta">
+                  <span class="meta-location"><i class="fa-solid fa-location-dot"></i> Virtual / Remote</span>
+                  <span class="meta-period"><i class="fa-regular fa-calendar"></i> Nov 2025 – Jan 2026</span>
+                </div>
+              </div>
+
+              <div class="card-separator"></div>
+
+              <ul class="exp-bullet-list">
+                <li>
+                  <span class="bullet-dot"></span>
+                  <span>Worked as a Frontend Developer on the <strong>Smart Speech Improvement Platform with Adaptive Practice and Real-Time Tracking</strong>.</span>
+                </li>
+                <li>
+                  <span class="bullet-dot"></span>
+                  <span>Developed responsive user interfaces using <strong>React.js, HTML5, CSS3, and JavaScript (ES6)</strong> for Login, Registration, and Dashboard modules.</span>
+                </li>
+                <li>
+                  <span class="bullet-dot"></span>
+                  <span>Implemented client-side validation, page routing, and integrated frontend components smoothly with backend REST APIs.</span>
+                </li>
+                <li>
+                  <span class="bullet-dot"></span>
+                  <span>Contributed to creating an interactive user experience for speech assessment, adaptive practice exercises, and real-time progress tracking features.</span>
+                </li>
+                <li>
+                  <span class="bullet-dot"></span>
+                  <span>Collaborated with team members, followed software development best practices, and maintained clean version control using <strong>Git and GitHub</strong>.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section certifications-section">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-badge">MILESTONES</p>
+          <h2 class="section-title">
+            <i class="fa-solid fa-award header-icon"></i>
+            <span class="gradient-text-title">CERTIFICATIONS</span>
+          </h2>
+          <div class="gradient-divider"></div>
+        </div>
+
+        <div class="certs-grid">
+          
+          <!-- Certificate 1: Infosys -->
+          <div class="cert-card reveal-fade-up">
+            <div class="cert-icon-wrapper">
+              <i class="fa-solid fa-certificate"></i>
+            </div>
+            <h4 class="cert-name">Infosys Springboard Internship</h4>
+            <p class="cert-issuer">Infosys Springboard</p>
+            <div class="cert-period">
+              <i class="fa-regular fa-calendar"></i> Nov 2025 – Jan 2026
+            </div>
+            <p class="cert-desc">Smart Speech Improvement Platform with Adaptive Practice & Real-Time Tracking</p>
+            <div class="cert-divider"></div>
+            <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="cert-link">
+              <span>View Credential</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <!-- Certificate 2: IBM -->
+          <div class="cert-card reveal-fade-up" style="transition-delay: 120ms;">
+            <div class="cert-icon-wrapper">
+              <i class="fa-solid fa-chart-pie"></i>
+            </div>
+            <h4 class="cert-name">Data Analysis with Python</h4>
+            <p class="cert-issuer">IBM SkillsBuild</p>
+            <div class="cert-period">
+              <i class="fa-regular fa-calendar"></i> Verified Certificate
+            </div>
+            <p class="cert-desc">Exploratory data analysis, statistical modeling, Pandas, NumPy, and data visualization</p>
+            <div class="cert-divider"></div>
+            <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="cert-link">
+              <span>View Credential</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <!-- Certificate 3: MindLuster -->
+          <div class="cert-card reveal-fade-up" style="transition-delay: 240ms;">
+            <div class="cert-icon-wrapper">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <h4 class="cert-name">Programming in Python</h4>
+            <p class="cert-issuer">MindLuster</p>
+            <div class="cert-period">
+              <i class="fa-regular fa-calendar"></i> Verified Certificate
+            </div>
+            <p class="cert-desc">Comprehensive Python programming, object-oriented design, and algorithms</p>
+            <div class="cert-divider"></div>
+            <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="cert-link">
+              <span>View Credential</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header">
+          <p class="section-badge">REACH OUT</p>
+          <h2 class="section-title">
+            <i class="fa-solid fa-comments header-icon"></i>
+            <span class="gradient-text-title">LET'S CONNECT</span>
+          </h2>
+          <div class="gradient-divider"></div>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Left: Contact Details & Socials -->
+          <div class="contact-info-column reveal-fade-left">
+            <h3 class="contact-subhead gradient-text-sub">Get in Touch</h3>
+            <p class="contact-pitch">
+              Open to opportunities in <strong>Software Engineering, Python/Django Development, Frontend/Full-Stack Roles, and AI/ML projects</strong>. Whether you have a project idea, a question, or just want to network, my inbox is always open!
+            </p>
+
+            <div class="contact-cards-list">
+              
+              <!-- Email Card -->
+              <a href="mailto:muchamarinagaraju1234@gmail.com" class="contact-item-card">
+                <div class="contact-item-icon">
+                  <i class="fa-regular fa-envelope"></i>
+                </div>
+                <div class="contact-item-text">
+                  <span class="contact-item-label">EMAIL</span>
+                  <span class="contact-item-value">muchamarinagaraju1234@gmail.com</span>
+                </div>
+              </a>
+
+              <!-- Location Card -->
+              <div class="contact-item-card">
+                <div class="contact-item-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-item-text">
+                  <span class="contact-item-label">LOCATION</span>
+                  <span class="contact-item-value">Hyderabad, Telangana, India</span>
+                </div>
+              </div>
+
+              <!-- Phone Card -->
+              <a href="tel:+916301787282" class="contact-item-card">
+                <div class="contact-item-icon">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-item-text">
+                  <span class="contact-item-label">PHONE</span>
+                  <span class="contact-item-value">+91 6301787282</span>
+                </div>
+              </a>
+
+            </div>
+
+            <!-- Social Media Follow -->
+            <div class="social-follow-section">
+              <p class="social-follow-title">Connect with me on Social Media</p>
+              <div class="social-follow-icons">
+                <a href="https://linkedin.com/in/nagaraju-muchamari" target="_blank" rel="noreferrer" class="social-btn" aria-label="LinkedIn" title="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/Nagaraju-08" target="_blank" rel="noreferrer" class="social-btn" aria-label="GitHub" title="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="mailto:muchamarinagaraju1234@gmail.com" class="social-btn" aria-label="Email" title="Email">
+                  <i class="fa-regular fa-envelope"></i>
+                </a>
+                <a href="tel:+916301787282" class="social-btn" aria-label="Phone" title="Phone">
+                  <i class="fa-solid fa-phone"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Glass Form -->
+          <div class="contact-form-column reveal-fade-right">
+            <div class="form-glass-card">
+              <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">YOUR NAME</label>
+                  <input type="text" id="contact-name" name="name" required placeholder="John Doe" class="form-input" />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">YOUR EMAIL</label>
+                  <input type="email" id="contact-email" name="email" required placeholder="john@example.com" class="form-input" />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-message" class="form-label">MESSAGE</label>
+                  <textarea id="contact-message" name="message" required rows="4" placeholder="Hi Nagaraju, I'd like to discuss a project..." class="form-input form-textarea"></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn" class="btn-send-message">
+                  <span id="btn-text">Send Message</span>
+                  <i id="btn-icon" class="fa-solid fa-paper-plane"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container footer-container">
+      <div class="footer-divider"></div>
+      <div class="footer-row">
+        <p class="footer-copy">© 2026 M. Nagaraju. All rights reserved.</p>
+        <p class="footer-crafted">
+          Crafted with <i class="fa-solid fa-heart text-pink-500 hover:scale-125 transition-transform inline-block"></i> & Passion for Innovation.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Floating Button -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Scroll to top" title="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+</body>
+</html>
